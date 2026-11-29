@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Publications | Maya Shen</title>
+    <meta
+      name="description"
+      content="Publications and research by Maya Shen."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23b509ac'/><text x='50' y='66' font-family='sans-serif' font-size='48' font-weight='700' fill='white' text-anchor='middle'>M</text></svg>"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          const saved = localStorage.getItem("theme");
+          const prefersDark =
+            window.matchMedia &&
+            window.matchMedia("(prefers-color-scheme: dark)").matches;
+          document.documentElement.setAttribute(
+            "data-theme",
+            saved || (prefersDark ? "dark" : "light")
+          );
+        } catch (_) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a class="site-brand" href="index.html"><strong>Maya</strong> Shen</a>
+        <div class="nav-right">
+          <nav aria-label="Primary navigation">
+            <ul class="nav-links" id="nav-links">
+              <li><a href="index.html">about</a></li>
+              <li>
+                <a href="publications.html" class="active">publications</a>
+              </li>
+              <li><a href="cv.html">cv</a></li>
+              <li><a href="fun.html">for fun</a></li>
+            </ul>
+          </nav>
+          <button
+            class="icon-btn"
+            id="theme-toggle"
+            type="button"
+            aria-label="Toggle dark mode"
+            title="Toggle theme"
+          >
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="5" />
+              <line x1="12" y1="1" x2="12" y2="3" />
+              <line x1="12" y1="21" x2="12" y2="23" />
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+              <line x1="1" y1="12" x2="3" y2="12" />
+              <line x1="21" y1="12" x2="23" y2="12" />
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+            </svg>
+          </button>
+          <button
+            class="icon-btn menu-toggle"
+            id="menu-toggle"
+            type="button"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="nav-links"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="18" x2="21" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+      <section class="page-header">
+        <h1 class="page-title">publications</h1>
+        <p class="page-subtitle">
+          Papers, preprints, and research artifacts in reverse chronological
+          order. Also available on <a href="https://scholar.google.com/" target="_blank" rel="noopener noreferrer">Google Scholar</a>.
+        </p>
+      </section>
+
+      <!-- Category Filters -->
+      <div class="pub-filters" role="group" aria-label="Filter publications">
+        <button class="filter-btn active" type="button" data-pub-filter="all">
+          All
+        </button>
+        <button class="filter-btn" type="button" data-pub-filter="conference">
+          Conference
+        </button>
+        <button class="filter-btn" type="button" data-pub-filter="journal">
+          Journal
+        </button>
+        <button class="filter-btn" type="button" data-pub-filter="preprint">
+          Preprint
+        </button>
+      </div>
+
+      <!-- 2026 -->
+      <section class="pub-year-group">
+        <h2 class="pub-year">2026</h2>
+        <ol class="pub-list">
+          <!-- EDIT: Copy a <li class="pub-item"> block to add a new paper -->
+          <li class="pub-item" data-category="conference">
+            <div>
+              <span class="pub-badge">Conf 2026</span>
+            </div>
+            <div>
+              <h3 class="pub-title">
+                A Representative Paper Title on an Interesting Research Problem
+              </h3>
+              <p class="pub-authors">
+                <span class="me">Maya Shen</span>, Coauthor Name, Senior Author
+              </p>
+              <p class="pub-venue">
+                Proceedings of the Conference on Research Topics (Conf), 2026
+              </p>
+              <div class="pub-actions">
+                <button
+                  class="pill-btn"
+                  type="button"
+                  data-drawer-target="pub-abs-1"
+                  aria-expanded="false"
+                >
+                  Abs
+                </button>
+                <button
+                  class="pill-btn"
+                  type="button"
+                  data-drawer-target="pub-bib-1"
+                  aria-expanded="false"
+                >
+                  BibTeX
+                </button>
+                <a class="pill-btn" href="#">PDF</a>
+                <a class="pill-btn" href="#">Code</a>
+              </div>
+              <div class="pub-drawer" id="pub-abs-1">
+                Replace this placeholder with a concise abstract describing the
+                research question, approach, and key results of the paper.
+              </div>
+              <div class="pub-drawer" id="pub-bib-1">
+                <div class="bibtex-header">
+                  <button
+                    class="copy-btn"
+                    type="button"
+                    data-copy-target="bib-code-1"
+                  >
+                    Copy
+                  </button>
+                </div>
+                <pre id="bib-code-1">@inproceedings{shen2026representative,
+  title     = {A Representative Paper Title on an Interesting Research Problem},
+  author    = {Shen, Maya and Name, Coauthor and Author, Senior},
+  booktitle = {Proceedings of the Conference on Research Topics},
+  year      = {2026}
+}</pre>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub-item" data-category="preprint">
+            <div>
+              <span class="pub-badge badge-muted">arXiv</span>
+            </div>
+            <div>
+              <h3 class="pub-title">
+                Work-in-Progress or Preprint Manuscript Title
+              </h3>
+              <p class="pub-authors">
+                <span class="me">Maya Shen</span>, Collaborator Name
+              </p>
+              <p class="pub-venue">arXiv preprint arXiv:2601.00000, 2026</p>
+              <div class="pub-actions">
+                <button
+                  class="pill-btn"
+                  type="button"
+                  data-drawer-target="pub-abs-2"
+                  aria-expanded="false"
+                >
+                  Abs
+                </button>
+                <button
+                  class="pill-btn"
+                  type="button"
+                  data-drawer-target="pub-bib-2"
+                  aria-expanded="false"
+                >
+                  BibTeX
+                </button>
+                <a class="pill-btn" href="#">arXiv</a>
+              </div>
+              <div class="pub-drawer" id="pub-abs-2">
+                Short placeholder abstract for a working paper or arXiv
+                preprint.
+              </div>
+              <div class="pub-drawer" id="pub-bib-2">
+                <div class="bibtex-header">
+                  <button
+                    class="copy-btn"
+                    type="button"
+                    data-copy-target="bib-code-2"
+                  >
+                    Copy
+                  </button>
+                </div>
+                <pre id="bib-code-2">@article{shen2026preprint,
+  title   = {Work-in-Progress or Preprint Manuscript Title},
+  author  = {Shen, Maya and Name, Collaborator},
+  journal = {arXiv preprint arXiv:2601.00000},
+  year    = {2026}
+}</pre>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- 2025 -->
+      <section class="pub-year-group">
+        <h2 class="pub-year">2025</h2>
+        <ol class="pub-list">
+          <li class="pub-item" data-category="journal">
+            <div>
+              <span class="pub-badge">Journal 2025</span>
+            </div>
+            <div>
+              <h3 class="pub-title">
+                Second Highlighted Paper or Journal Article Title
+              </h3>
+              <p class="pub-authors">
+                First Author, <span class="me">Maya Shen</span>, Another Author
+              </p>
+              <p class="pub-venue">Journal of Example Research, 2025</p>
+              <div class="pub-actions">
+                <button
+                  class="pill-btn"
+                  type="button"
+                  data-drawer-target="pub-abs-3"
+                  aria-expanded="false"
+                >
+                  Abs
+                </button>
+                <button
+                  class="pill-btn"
+                  type="button"
+                  data-drawer-target="pub-bib-3"
+                  aria-expanded="false"
+                >
+                  BibTeX
+                </button>
+                <a class="pill-btn" href="#">PDF</a>
+                <a class="pill-btn" href="#">Slides</a>
+              </div>
+              <div class="pub-drawer" id="pub-abs-3">
+                Placeholder abstract for your 2025 journal publication. Click
+                "BibTeX" to preview or copy the formatted citation.
+              </div>
+              <div class="pub-drawer" id="pub-bib-3">
+                <div class="bibtex-header">
+                  <button
+                    class="copy-btn"
+                    type="button"
+                    data-copy-target="bib-code-3"
+                  >
+                    Copy
+                  </button>
+                </div>
+                <pre id="bib-code-3">@article{author2025second,
+  title   = {Second Highlighted Paper or Journal Article Title},
+  author  = {Author, First and Shen, Maya and Author, Another},
+  journal = {Journal of Example Research},
+  year    = {2025}
+}</pre>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; 2026 Maya Shen &middot; Hosted on GitHub Pages</p>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

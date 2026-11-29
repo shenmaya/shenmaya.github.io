@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-label="Botanical leaf placeholder illustration">
+  <rect width="480" height="360" fill="#eef3ee" />
+  <circle cx="240" cy="180" r="105" fill="#dfe9df" />
+  <path d="M240 275 C240 190 240 130 240 95" stroke="#6f8f72" stroke-width="4" stroke-linecap="round" />
+  <path d="M240 215 C195 205 170 175 175 140 C210 145 235 175 240 215 Z" fill="#89aa8c" />
+  <path d="M240 185 C285 175 310 145 305 110 C270 115 245 145 240 185 Z" fill="#6f8f72" />
+  <path d="M240 245 C278 238 300 212 296 184 C266 188 245 212 240 245 Z" fill="#9fbca1" />
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-label="Coffee and notebook placeholder illustration">
+  <rect width="480" height="360" fill="#f5efe9" />
+  <rect x="85" y="75" width="185" height="215" rx="10" fill="#ffffff" stroke="#dfd3c7" stroke-width="3" />
+  <line x1="115" y1="125" x2="235" y2="125" stroke="#dfd3c7" stroke-width="5" stroke-linecap="round" />
+  <line x1="115" y1="155" x2="220" y2="155" stroke="#dfd3c7" stroke-width="5" stroke-linecap="round" />
+  <line x1="115" y1="185" x2="205" y2="185" stroke="#dfd3c7" stroke-width="5" stroke-linecap="round" />
+  <circle cx="348" cy="195" r="56" fill="#ffffff" stroke="#d5c2b2" stroke-width="3" />
+  <circle cx="348" cy="195" r="42" fill="#b88b67" />
+  <circle cx="348" cy="195" r="36" fill="#c99e7a" />
+  <path d="M402 185 C422 185 422 210 402 210" fill="none" stroke="#d5c2b2" stroke-width="6" stroke-linecap="round" />
+</svg>

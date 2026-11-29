@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>For Fun | Maya Shen</title>
+    <meta
+      name="description"
+      content="Hobbies, side projects, favorites, and photos by Maya Shen."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23b509ac'/><text x='50' y='66' font-family='sans-serif' font-size='48' font-weight='700' fill='white' text-anchor='middle'>M</text></svg>"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          const saved = localStorage.getItem("theme");
+          const prefersDark =
+            window.matchMedia &&
+            window.matchMedia("(prefers-color-scheme: dark)").matches;
+          document.documentElement.setAttribute(
+            "data-theme",
+            saved || (prefersDark ? "dark" : "light")
+          );
+        } catch (_) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a class="site-brand" href="index.html"><strong>Maya</strong> Shen</a>
+        <div class="nav-right">
+          <nav aria-label="Primary navigation">
+            <ul class="nav-links" id="nav-links">
+              <li><a href="index.html">about</a></li>
+              <li><a href="publications.html">publications</a></li>
+              <li><a href="cv.html">cv</a></li>
+              <li><a href="fun.html" class="active">for fun</a></li>
+            </ul>
+          </nav>
+          <button
+            class="icon-btn"
+            id="theme-toggle"
+            type="button"
+            aria-label="Toggle dark mode"
+            title="Toggle theme"
+          >
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="5" />
+              <line x1="12" y1="1" x2="12" y2="3" />
+              <line x1="12" y1="21" x2="12" y2="23" />
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+              <line x1="1" y1="12" x2="3" y2="12" />
+              <line x1="21" y1="12" x2="23" y2="12" />
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+            </svg>
+          </button>
+          <button
+            class="icon-btn menu-toggle"
+            id="menu-toggle"
+            type="button"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="nav-links"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="18" x2="21" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+      <section class="page-header">
+        <h1 class="page-title">for fun</h1>
+        <p class="page-subtitle">
+          Things I enjoy outside of research — hobbies, snapshots, and small
+          favorite things.
+        </p>
+      </section>
+
+      <!-- Hobbies / Side Quests -->
+      <!-- EDIT: Customize or remove cards to match your actual hobbies -->
+      <section class="section-block" style="margin-top: 0">
+        <div class="section-heading">
+          <h2>hobbies &amp; side quests</h2>
+        </div>
+
+        <div class="fun-cards-grid">
+          <article class="fun-card">
+            <div class="fun-card-header">
+              <span class="fun-card-icon" aria-hidden="true">&#127956;</span>
+              <h3>Outdoors &amp; Exploring</h3>
+            </div>
+            <p>
+              Placeholder for favorite trails, weekend trips, national parks, or
+              places you love exploring.
+            </p>
+          </article>
+
+          <article class="fun-card">
+            <div class="fun-card-header">
+              <span class="fun-card-icon" aria-hidden="true">&#9749;</span>
+              <h3>Cooking, Baking &amp; Cafes</h3>
+            </div>
+            <p>
+              Placeholder for favorite recipes, baking experiments, or a running
+              list of great local coffee spots.
+            </p>
+          </article>
+
+          <article class="fun-card">
+            <div class="fun-card-header">
+              <span class="fun-card-icon" aria-hidden="true">&#127912;</span>
+              <h3>Creative Projects</h3>
+            </div>
+            <p>
+              Placeholder for photography, sketching, pottery, music, or fun
+              weekend coding projects.
+            </p>
+          </article>
+
+          <article class="fun-card">
+            <div class="fun-card-header">
+              <span class="fun-card-icon" aria-hidden="true">&#128218;</span>
+              <h3>Books &amp; Media</h3>
+            </div>
+            <p>
+              Placeholder for genres you love reading, favorite films, or
+              podcasts on repeat.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Photo Snapshots -->
+      <!-- EDIT: Replace assets/img/fun/photo-*.svg with your own photos -->
+      <section class="section-block">
+        <div class="section-heading">
+          <h2>snapshots</h2>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card">
+            <img
+              src="assets/img/fun/photo-1.svg"
+              alt="Placeholder snapshot 1"
+            />
+            <figcaption>Favorite hike or travel memory</figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <img
+              src="assets/img/fun/photo-2.svg"
+              alt="Placeholder snapshot 2"
+            />
+            <figcaption>Weekend coffee &amp; notebook</figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <img
+              src="assets/img/fun/photo-3.svg"
+              alt="Placeholder snapshot 3"
+            />
+            <figcaption>Plants, crafts, or something you made</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Currently / Favorites Shelf -->
+      <section class="section-block">
+        <div class="section-heading">
+          <h2>currently enjoying</h2>
+        </div>
+
+        <ul class="favorites-list">
+          <li>
+            <span class="fav-label">Reading</span>
+            <span><em>Book Title</em> by Author Name</span>
+          </li>
+          <li>
+            <span class="fav-label">Listening</span>
+            <span>Favorite album, playlist, or podcast</span>
+          </li>
+          <li>
+            <span class="fav-label">Making</span>
+            <span>A current recipe, craft, or side project</span>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; 2026 Maya Shen &middot; Hosted on GitHub Pages</p>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

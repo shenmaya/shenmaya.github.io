@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360" role="img" aria-label="Mountain trail placeholder illustration">
+  <defs>
+    <linearGradient id="sky1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e8eff6" />
+      <stop offset="100%" stop-color="#f7ece8" />
+    </linearGradient>
+  </defs>
+  <rect width="480" height="360" fill="url(#sky1)" />
+  <circle cx="365" cy="90" r="32" fill="#f3d2b3" />
+  <path d="M0 280 L130 155 L245 255 L340 165 L480 285 L480 360 L0 360 Z" fill="#b9c6d4" />
+  <path d="M0 310 L170 215 L315 305 L420 235 L480 295 L480 360 L0 360 Z" fill="#899bad" />
+</svg>

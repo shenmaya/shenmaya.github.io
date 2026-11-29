@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CV | Maya Shen</title>
+    <meta name="description" content="Curriculum Vitae of Maya Shen." />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23b509ac'/><text x='50' y='66' font-family='sans-serif' font-size='48' font-weight='700' fill='white' text-anchor='middle'>M</text></svg>"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          const saved = localStorage.getItem("theme");
+          const prefersDark =
+            window.matchMedia &&
+            window.matchMedia("(prefers-color-scheme: dark)").matches;
+          document.documentElement.setAttribute(
+            "data-theme",
+            saved || (prefersDark ? "dark" : "light")
+          );
+        } catch (_) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a class="site-brand" href="index.html"><strong>Maya</strong> Shen</a>
+        <div class="nav-right">
+          <nav aria-label="Primary navigation">
+            <ul class="nav-links" id="nav-links">
+              <li><a href="index.html">about</a></li>
+              <li><a href="publications.html">publications</a></li>
+              <li><a href="cv.html" class="active">cv</a></li>
+              <li><a href="fun.html">for fun</a></li>
+            </ul>
+          </nav>
+          <button
+            class="icon-btn"
+            id="theme-toggle"
+            type="button"
+            aria-label="Toggle dark mode"
+            title="Toggle theme"
+          >
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="5" />
+              <line x1="12" y1="1" x2="12" y2="3" />
+              <line x1="12" y1="21" x2="12" y2="23" />
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+              <line x1="1" y1="12" x2="3" y2="12" />
+              <line x1="21" y1="12" x2="23" y2="12" />
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+            </svg>
+          </button>
+          <button
+            class="icon-btn menu-toggle"
+            id="menu-toggle"
+            type="button"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="nav-links"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="18" x2="21" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+      <section class="page-header page-header-row">
+        <div>
+          <h1 class="page-title">cv</h1>
+          <p class="page-subtitle">
+            Education, research experience, honors, and skills.
+          </p>
+        </div>
+        <!-- EDIT: Drop your PDF at assets/pdf/cv.pdf to enable this button -->
+        <a class="btn-primary" href="assets/pdf/cv.pdf" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          Download PDF
+        </a>
+      </section>
+
+      <!-- General Info -->
+      <section class="cv-card">
+        <h2>General Information</h2>
+        <table class="cv-kv-table">
+          <tbody>
+            <tr>
+              <td>Full Name</td>
+              <td>Maya Shen</td>
+            </tr>
+            <tr>
+              <td>Email</td>
+              <td><a href="mailto:you@example.com">you@example.com</a></td>
+            </tr>
+            <tr>
+              <td>Location</td>
+              <td>City, State</td>
+            </tr>
+            <tr>
+              <td>Languages</td>
+              <td>English, [Other Languages]</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Education -->
+      <section class="cv-card">
+        <h2>Education</h2>
+
+        <div class="cv-entry">
+          <span class="cv-date">2024 – Present</span>
+          <div>
+            <p class="cv-entry-title">Degree Program (e.g., Ph.D. / M.S. in Field)</p>
+            <p class="cv-entry-org">University Name &middot; City, State</p>
+            <ul class="cv-bullets">
+              <li>Advisor: Prof. Advisor Name</li>
+              <li>Focus: Brief summary of research focus or thesis topic.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="cv-entry">
+          <span class="cv-date">2020 – 2024</span>
+          <div>
+            <p class="cv-entry-title">B.S. / B.A. in Major</p>
+            <p class="cv-entry-org">University Name &middot; City, State</p>
+            <ul class="cv-bullets">
+              <li>Honors / Minor / Relevant coursework highlight.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience -->
+      <section class="cv-card">
+        <h2>Experience</h2>
+
+        <div class="cv-entry">
+          <span class="cv-date">Summer 2025</span>
+          <div>
+            <p class="cv-entry-title">Research Intern / Role Title</p>
+            <p class="cv-entry-org">Organization or Lab &middot; Location</p>
+            <ul class="cv-bullets">
+              <li>Short bullet describing key project or outcome.</li>
+              <li>Second bullet highlighting technical contribution or impact.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="cv-entry">
+          <span class="cv-date">2023 – 2024</span>
+          <div>
+            <p class="cv-entry-title">Research Assistant</p>
+            <p class="cv-entry-org">Lab Name, University &middot; Location</p>
+            <ul class="cv-bullets">
+              <li>Brief description of research work, experiments, or software built.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Honors & Awards -->
+      <section class="cv-card">
+        <h2>Honors &amp; Awards</h2>
+
+        <div class="cv-entry">
+          <span class="cv-date">2025</span>
+          <div>
+            <p class="cv-entry-title">Fellowship or Award Name</p>
+            <p class="cv-entry-org">Granting Organization</p>
+          </div>
+        </div>
+
+        <div class="cv-entry">
+          <span class="cv-date">2024</span>
+          <div>
+            <p class="cv-entry-title">Academic Distinction / Scholarship</p>
+            <p class="cv-entry-org">University Name</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section class="cv-card">
+        <h2>Skills</h2>
+        <table class="cv-kv-table">
+          <tbody>
+            <tr>
+              <td>Programming</td>
+              <td>Python, R, C++, JavaScript, SQL</td>
+            </tr>
+            <tr>
+              <td>Tools</td>
+              <td>Git, PyTorch, LaTeX, Linux</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; 2026 Maya Shen &middot; Hosted on GitHub Pages</p>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
