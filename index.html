@@ -4,7 +4,10 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Maya Shen</title>
-    <meta name="description" content="Personal website of Maya Shen." />
+    <meta
+      name="description"
+      content="Personal website of Maya Shen — Biostatistician at Genentech and Statistics Ph.D. from Carnegie Mellon University."
+    />
     <link
       rel="icon"
       href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23b509ac'/><text x='50' y='66' font-family='sans-serif' font-size='48' font-weight='700' fill='white' text-anchor='middle'>M</text></svg>"
@@ -42,7 +45,9 @@
               <li><a href="index.html" class="active">about</a></li>
               <li><a href="publications.html">publications</a></li>
               <li><a href="cv.html">cv</a></li>
+              <!-- Hidden for now; uncomment when ready to publish fun.html:
               <li><a href="fun.html">for fun</a></li>
+              -->
             </ul>
           </nav>
           <button
@@ -112,43 +117,51 @@
 
     <!-- Main Content -->
     <main class="container">
-      <!-- EDIT: Your name and one-line subtitle -->
       <section class="page-header">
         <h1 class="page-title"><strong>Maya</strong> Shen</h1>
         <p class="page-subtitle">
-          Your Role / Title &middot;
-          <a href="#">Affiliation or Lab</a> &middot; City, State
+          Biostatistician, Early Development Biometrics &middot; Genentech &middot;
+          South San Francisco, CA
         </p>
       </section>
 
-      <!-- EDIT: Bio on the left, Profile photo + short info on the right -->
+      <!-- Bio & Profile Photo -->
       <section class="about-grid">
         <div class="about-bio">
           <p>
-            Hi! I'm <strong>Maya Shen</strong>, a [your role — e.g., researcher /
-            graduate student / engineer] interested in [Topic A], [Topic B], and
-            [Topic C]. Currently, I work on [brief one-sentence description of
-            what you're building or researching].
+            Hi! I'm <strong>Maya Shen</strong>, a Biostatistician in Early
+            Development Biometrics (Product Development Data Sciences) at
+            <strong>Genentech</strong>. I earned my Ph.D. in Statistics from
+            <strong>Carnegie Mellon University</strong> (May 2026), advised by
+            Prof. Kathryn Roeder, and my B.A. with High Distinction in Computer
+            Science from <strong>UC Berkeley</strong> (May 2020).
           </p>
           <p>
-            Previously, I studied [your degree/major] at
-            <a href="#">Your University</a>, where I worked with [Advisor or
-            Group] on [short highlight]. Feel free to browse my
-            <a href="publications.html">publications</a>, check out my
-            <a href="cv.html">CV</a>, or stop by the
-            <a href="fun.html">for fun</a> page to see what I enjoy outside of
-            work.
+            My research focuses on statistical methods for genomics and
+            biomedicine — including multi-omics and gene networks, single-cell
+            and spatial transcriptomics, causal inference, machine learning, and
+            data visualization. During my Ph.D., I collaborated with researchers
+            at CMU, UPMC, the Sydney Precision Data Science Centre (University
+            of Sydney), and UC Berkeley, and previously interned at Genentech,
+            Sony AI, and NASA Jet Propulsion Laboratory.
           </p>
           <p>
-            Always happy to chat about research, collaborations, or new ideas —
-            feel free to reach out via email!
+            I am also passionate about statistics and data science education and
+            community building — having served as a Lecturer for UC Berkeley's
+            Data 100, a Teaching Assistant for the Harvard Data Science Review
+            Generative-AI Intensive, President of CMU Women in Statistics, and
+            an organizer for WiDS Pittsburgh@CMU. Feel free to explore my
+            <a href="publications.html">publications &amp; talks</a> or view my
+            <a href="cv.html">CV</a>.
           </p>
 
-          <!-- EDIT: Research / Interest tags -->
           <div class="tag-list" aria-label="Research interests">
-            <span class="tag">Research Area 1</span>
-            <span class="tag">Research Area 2</span>
-            <span class="tag">Research Area 3</span>
+            <span class="tag">Statistical Genomics</span>
+            <span class="tag">Multi-Omics &amp; Networks</span>
+            <span class="tag">Causal Inference</span>
+            <span class="tag">Biostatistics</span>
+            <span class="tag">Machine Learning</span>
+            <span class="tag">Data Visualization</span>
           </div>
         </div>
 
@@ -160,9 +173,9 @@
             alt="Portrait of Maya Shen"
           />
           <div class="profile-info">
-            <p>Office / Lab Name</p>
-            <p>Institution / Company</p>
-            <p>City, State</p>
+            <p>Product Development Data Sciences</p>
+            <p>Genentech</p>
+            <p>South San Francisco, CA</p>
           </div>
         </aside>
       </section>
@@ -171,73 +184,119 @@
       <section class="section-block">
         <div class="section-heading">
           <h2>selected publications</h2>
-          <a class="section-link" href="publications.html">view all &rarr;</a>
+          <a class="section-link" href="publications.html"
+            >papers &amp; talks &rarr;</a
+          >
         </div>
 
         <ol class="pub-list">
-          <!-- EDIT: Selected Publication 1 -->
           <li class="pub-item">
             <div>
-              <span class="pub-badge">Conf 2026</span>
+              <span class="pub-badge">Nature Genetics</span>
             </div>
             <div>
               <h3 class="pub-title">
-                A Representative Paper Title on an Interesting Research Problem
+                Principles and assumptions underlying domain detection in
+                spatial transcriptomics
               </h3>
               <p class="pub-authors">
-                <span class="me">Maya Shen</span>, Coauthor Name, Senior Author
+                P. Panwar, C. Chen, S. Ding, F. Ameen,
+                <span class="me">M. Shen</span>, D. Kim, R. Jayakumar,
+                M. Woollard, J. Chuah, X. Liang, J. Yang, E. Patrick, P. Yang,
+                S. C. Hicks, S. Ghazanfar
               </p>
-              <p class="pub-venue">
-                Proceedings of the Conference on Research Topics (Conf), 2026
-              </p>
+              <p class="pub-venue">Nature Genetics, 2026</p>
               <div class="pub-actions">
-                <button
+                <a
                   class="pill-btn"
-                  type="button"
-                  data-drawer-target="home-abs-1"
-                  aria-expanded="false"
+                  href="https://doi.org/10.1038/s41588-026-02812-7"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >DOI</a
                 >
-                  Abs
-                </button>
-                <a class="pill-btn" href="#">PDF</a>
-                <a class="pill-btn" href="#">Code</a>
-              </div>
-              <div class="pub-drawer" id="home-abs-1">
-                Replace this placeholder with a concise 2–3 sentence summary of
-                the paper's motivation, key method, and main takeaway.
               </div>
             </div>
           </li>
 
-          <!-- EDIT: Selected Publication 2 -->
           <li class="pub-item">
             <div>
-              <span class="pub-badge">Journal 2025</span>
+              <span class="pub-badge">npj Syst Biol</span>
             </div>
             <div>
               <h3 class="pub-title">
-                Second Highlighted Paper or Preprint Title
+                Large Language Models for Accessible Reporting of Bioinformatics
+                Analyses in Interdisciplinary Contexts
               </h3>
               <p class="pub-authors">
-                First Author, <span class="me">Maya Shen</span>, Another Author
+                L. Yu, D. Kim, Y. Cao, M. W. S. Shu,
+                <span class="me">M. Shen</span>, C. Liang, R. Jayakumar,
+                W. Ding, F. Yang, X. Zhang, P. Yang, J. Kim, J. Y. H. Yang
               </p>
-              <p class="pub-venue">Journal of Example Research, 2025</p>
+              <p class="pub-venue">
+                npj Systems Biology and Applications, 2026
+              </p>
               <div class="pub-actions">
-                <button
+                <a
                   class="pill-btn"
-                  type="button"
-                  data-drawer-target="home-abs-2"
-                  aria-expanded="false"
+                  href="https://doi.org/10.1038/s41540-026-00849-2"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >DOI</a
                 >
-                  Abs
-                </button>
-                <a class="pill-btn" href="#">PDF</a>
-                <a class="pill-btn" href="#">Slides</a>
               </div>
-              <div class="pub-drawer" id="home-abs-2">
-                Brief abstract placeholder for your second selected publication.
-                You can highlight your top 2–3 papers here and list everything
-                on the Publications page.
+            </div>
+          </li>
+
+          <li class="pub-item">
+            <div>
+              <span class="pub-badge">Brief. Bioinform.</span>
+            </div>
+            <div>
+              <h3 class="pub-title">
+                Causal differential expression analysis under unmeasured
+                confounders with causarray
+              </h3>
+              <p class="pub-authors">
+                J. Du, <span class="me">M. Shen</span>, H. Mathys, K. Roeder
+              </p>
+              <p class="pub-venue">
+                bioRxiv, 2025 &middot; Accepted to Briefings in Bioinformatics
+              </p>
+              <div class="pub-actions">
+                <a
+                  class="pill-btn"
+                  href="https://doi.org/10.1101/2025.01.30.635593"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >bioRxiv</a
+                >
+              </div>
+            </div>
+          </li>
+
+          <li class="pub-item">
+            <div>
+              <span class="pub-badge badge-muted">bioRxiv</span>
+            </div>
+            <div>
+              <h3 class="pub-title">
+                DAWN-SCAPE: Discovering Associations With Networks through
+                Shared Contextual Analysis of Phenotype and Expression
+              </h3>
+              <p class="pub-authors">
+                <span class="me">M. Shen</span>, J. Tian, B. Devlin, K. Roeder
+              </p>
+              <p class="pub-venue">
+                bioRxiv, 2025 &middot; Under review at Molecular Psychiatry
+              </p>
+              <div class="pub-actions">
+                <a
+                  class="pill-btn"
+                  href="https://doi.org/10.64898/2025.12.09.691744"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >bioRxiv</a
+                >
               </div>
             </div>
           </li>
@@ -245,10 +304,9 @@
       </section>
 
       <!-- Social Links -->
-      <!-- EDIT: Update href URLs with your own email and profiles -->
       <section class="social-section" aria-label="Contact and social links">
         <div class="social-icons">
-          <a href="mailto:you@example.com" aria-label="Email" title="Email">
+          <a href="mailto:mayashen@cmu.edu" aria-label="Email" title="Email">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <rect x="2" y="4" width="20" height="16" rx="2" />
               <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
@@ -266,19 +324,7 @@
             </svg>
           </a>
           <a
-            href="https://scholar.google.com/"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Google Scholar"
-            title="Google Scholar"
-          >
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
-              <path d="M6 12v5c3 3 9 3 12 0v-5" />
-            </svg>
-          </a>
-          <a
-            href="https://www.linkedin.com/"
+            href="https://www.linkedin.com/in/shenmaya/"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="LinkedIn"
@@ -290,7 +336,8 @@
           </a>
         </div>
         <p class="contact-note">
-          Best way to reach me is via email — feel free to say hello!
+          Best way to reach me is via email at
+          <a href="mailto:mayashen@cmu.edu">mayashen@cmu.edu</a>.
         </p>
       </section>
     </main>
